@@ -49,3 +49,21 @@ Desenvolvimento de negócios · Negociação · Planejamento estratégico · Com
 📍 Atibaia/SP · Aberto a conexões e parcerias
 
 </div>
+
+## Projetos
+
+<div align="center">
+
+[![Captação de Leads com IA](https://github-readme-stats.vercel.app/api/pin/?username=Proj-JCP&repo=como-usar-ia-captacao-leads&theme=tokyonight&hide_border=true)](https://github.com/Proj-JCP/como-usar-ia-captacao-leads)
+[![NLW Unite](https://github-readme-stats.vercel.app/api/pin/?username=Proj-JCP&repo=nlw-unite&theme=tokyonight&hide_border=true)](https://github.com/Proj-JCP/nlw-unite)
+
+</div>
+
+## Atividade
+
+<div align="center">
+
+![Sequência de contribuições](https://streak-stats.demolab.com?user=Proj-JCP&theme=tokyonight&hide_border=true)
+![Gráfico de atividade](https://github-readme-activity-graph.vercel.app/graph?username=Proj-JCP&theme=tokyo-night&hide_border=true)
+
+</div>
