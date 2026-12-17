@@ -57,29 +57,10 @@ Desenvolvimento de negócios · Negociação · Planejamento estratégico · Com
 
 </div>
 
-## Linha do tempo profissional
+## Trajetória
 
-| Período | Cargo | Empresa |
-|---|---|---|
-| out/2026 – atual | Analista de Negócios | Plateia Produções |
-| nov/2023 – atual | Palestrante convidado | Casa do Caminho |
-| dez/2016 – mai/2024 | Coordenador de Projetos | Viação Atibaia São Paulo |
-| mar/2010 – dez/2016 | Supervisor de Tesouraria | Viação Atibaia São Paulo |
-| mar/2003 – mar/2010 | Assistente de Tesouraria | Viação Atibaia São Paulo |
-| dez/2000 – mar/2003 | Caixa | Viação Atibaia São Paulo |
-| ago/1999 – dez/2000 | Assistente Administrativo | Viação Atibaia São Paulo |
-| mar/1998 – ago/1999 | Cobrador de Ônibus | Viação Atibaia São Paulo |
+<div align="center">
 
-**Formação:** Administração — Universidade Paulista (UNIP), 2008–2012
+![Linha do tempo, certificações e cursos](trajetoria.svg)
 
-## Certificações
-
-- **NLW Unite Fullstack** — Rocketseat (2024)
-- **Versionamento de Código com Git e GitHub** — DIO (2024)
-- **Introdução ao Git e ao GitHub** — DIO (2021)
-- **Python** (série completa: lógica, operadores, estruturas, vetores e matrizes) — DIO (2021–2024)
-- **Trabalhando em Equipes Ágeis** — DIO
-
-## Cursos
-
-Implantação ERP Globus/Praxio · Implantação BPE · E-Social · Power BI · Liderança (Senai/SP) · Metodologia Agile/Scrum · Pacote Office · Recursos Humanos · Instalação Elétrica Residencial · Lógica de Programação
+</div>
