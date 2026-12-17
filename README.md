@@ -64,6 +64,5 @@ Desenvolvimento de negócios · Negociação · Planejamento estratégico · Com
 <div align="center">
 
 ![Sequência de contribuições](https://streak-stats.demolab.com?user=Proj-JCP&theme=tokyonight&hide_border=true)
-![Gráfico de atividade](https://github-readme-activity-graph.vercel.app/graph?username=Proj-JCP&theme=tokyo-night&hide_border=true)
 
 </div>
