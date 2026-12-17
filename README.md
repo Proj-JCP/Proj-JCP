@@ -43,8 +43,7 @@ Desenvolvimento de negócios · Negociação · Planejamento estratégico · Com
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=Proj-JCP&show_icons=true&theme=tokyonight&hide_border=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Proj-JCP&layout=compact&theme=tokyonight&hide_border=true)
+![Estatísticas e linguagens](estatisticas.svg)
 
 📍 Atibaia/SP · Aberto a conexões e parcerias
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6c9"/><stop offset=".5" stop-color="#147a9e"/><stop offset="1" stop-color="#0b5d7d"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef9fc"/><stop offset="1" stop-color="#cdeef7"/></linearGradient>
+</defs>
+<rect width="920" height="300" fill="white"/>
+<g>
+<rect x="10" y="10" width="440" height="280" rx="18" fill="url(#b)" stroke="#147a9e" stroke-width="3"/>
+<rect x="10" y="10" width="440" height="52" rx="18" fill="url(#h)"/>
+<text x="32" y="45" font-size="24" font-weight="bold" fill="white">Estatísticas do GitHub</text>
+<text x="32" y="92" font-size="15" fill="#335">Histórico público e privado</text>
+<g font-size="17" fill="#123">
+<text x="32" y="130">Commits indexados</text><text x="250" y="130" font-weight="bold">1.782</text>
+<text x="32" y="168">Pull requests</text><text x="250" y="168" font-weight="bold">16</text>
+<text x="32" y="206">Issues abertas</text><text x="250" y="206" font-weight="bold">414</text>
+<text x="32" y="244">Estrelas recebidas</text><text x="250" y="244" font-weight="bold">0</text>
+</g>
+<circle cx="375" cy="165" r="48" fill="none" stroke="#d7eef5" stroke-width="10"/>
+<circle cx="375" cy="165" r="48" fill="none" stroke="#58a832" stroke-width="10" stroke-dasharray="270 302" transform="rotate(-90 375 165)"/>
+<text x="375" y="168" font-size="34" font-weight="bold" text-anchor="middle" fill="#123">39</text>
+<text x="375" y="190" font-size="14" text-anchor="middle" fill="#335">repos</text>
+<text x="330" y="245" font-size="14" fill="#2e7d32">● 35 privados</text>
+<text x="330" y="268" font-size="14" fill="#147a9e">● 4 públicos</text>
+</g>
+<g>
+<rect x="470" y="10" width="440" height="280" rx="18" fill="url(#b)" stroke="#147a9e" stroke-width="3"/>
+<rect x="470" y="10" width="440" height="52" rx="18" fill="url(#h)"/>
+<text x="492" y="45" font-size="24" font-weight="bold" fill="white">Linguagens mais usadas</text>
+<text x="492" y="92" font-size="15" fill="#335">Por bytes nos repositórios próprios, exceto forks</text>
+<g>
+<rect x="492" y="108" width="145" height="16" rx="8" fill="#3178c6"/>
+<rect x="637" y="108" width="129" height="16" fill="#3572a5"/>
+<rect x="766" y="108" width="69" height="16" fill="#f9ac00"/>
+<rect x="835" y="108" width="38" height="16" fill="#f1e05a"/>
+<rect x="873" y="108" width="15" height="16" rx="7" fill="#663399"/>
+</g>
+<g font-size="17" fill="#123">
+<text x="492" y="162">● TypeScript</text><text x="650" y="162">36,3%</text>
+<text x="720" y="162">● Python</text><text x="850" y="162">32,3%</text>
+<text x="492" y="205">● MDX</text><text x="650" y="205">17,2%</text>
+<text x="720" y="205">● JavaScript</text><text x="850" y="205">9,5%</text>
+<text x="492" y="248">● CSS</text><text x="650" y="248">1,8%</text>
+<text x="720" y="248">● Outras</text><text x="850" y="248">3,0%</text>
+</g>
+</g>
+</svg>
