@@ -13,7 +13,7 @@
 <text x="32" y="130">Repositórios públicos</text><text x="250" y="130" font-weight="bold">12</text>
 <text x="32" y="168">Pull requests</text><text x="250" y="168" font-weight="bold">0</text>
 <text x="32" y="206">Issues abertas</text><text x="250" y="206" font-weight="bold">0</text>
-<text x="32" y="244">Estrelas recebidas</text><text x="250" y="244" font-weight="bold">0</text>
+<text x="32" y="244">Estrelas recebidas</text><text x="250" y="244" font-weight="bold">1</text>
 </g>
 <circle cx="375" cy="165" r="48" fill="none" stroke="#d7eef5" stroke-width="10"/>
 <circle cx="375" cy="165" r="48" fill="none" stroke="#58a832" stroke-width="10" stroke-dasharray="270 302" transform="rotate(-90 375 165)"/>
