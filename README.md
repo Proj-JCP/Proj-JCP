@@ -43,7 +43,7 @@ Desenvolvimento de negócios · Negociação · Planejamento estratégico · Com
 
 <div align="center">
 
-![Estatísticas e linguagens](estatisticas.svg)
+![Estatísticas e linguagens](estatisticas-reais.svg)
 
 📍 Atibaia/SP · Aberto a conexões e parcerias
 
